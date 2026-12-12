@@ -1525,6 +1525,14 @@ html:not(.js) .lang-switch {
 .sub-hero .res-chip + .hero-actions {
   margin-top: 22px;
 }
+.res-tnc {
+  margin: 10px 0 0 6px;
+  font-size: 13px;
+  color: var(--muted, rgba(17, 17, 17, 0.6));
+}
+.sub-hero .res-tnc + .hero-actions {
+  margin-top: 22px;
+}
 .btn--wa .chip {
   background: #1a7f43;
   color: var(--white);

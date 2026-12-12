@@ -52,6 +52,7 @@ RESIDENTIAL = {
     "subsidy_small_open": 97290,     # up to 2.18 kW, OPEN category (Rs)
     "subsidy_small_scst": 102695,    # up to 2.18 kW, SC/ST category (Rs)
     "subsidy_3kw": 78000,            # 3 kW and above (Rs)
+    "subsidy_hero": 102000,          # rounded "up to" figure for the hero chip (Nisharg, 11 Dec)
     "last_date_en": "31 March 2027",
     "last_date_gu": "31 માર્ચ 2027",
     # Indicative generation in Gujarat, units (kWh) per month
@@ -83,6 +84,7 @@ def residential_values():
         "res_sub_open": "&#8377;" + inr(r["subsidy_small_open"]),
         "res_sub_scst": "&#8377;" + inr(r["subsidy_small_scst"]),
         "res_sub_3kw": "&#8377;" + inr(r["subsidy_3kw"]),
+        "res_sub_hero": "&#8377;" + inr(r["subsidy_hero"]),
         "res_sub_max": "&#8377;" + inr(max(r["subsidy_small_open"], r["subsidy_small_scst"], r["subsidy_3kw"])),
         "res_last_date_en": esc(r["last_date_en"]),
         "res_last_date_gu": esc(r["last_date_gu"]),
